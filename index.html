@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="Images/CupTexture.png">
+    <title>Coffee Machine</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css?family=Jersey+10:regular" rel="stylesheet" />
+</head>
+
+<body>
+    <div class="wrap">
+        <div id="messageDiv" class="coffeeMessageDiv">
+            <p id="messageText">Coffee is done!</p>
+        </div>
+        <div class="coffeeContainer">
+            <div class="screenDiv">
+                <div class="scanLines"></div>
+                <div class="starterScreen">
+                    <p>BODYA TECHNOLOGIES</p>
+                </div>
+                <div class="coffeeScreen">
+                    <div id="BtnLeft" class="arrowBtn">
+                        <p id="ScrollCoffeeLeft"></p>
+                    </div>
+                    <p id="CoffeeTextDisplay">Cappuccino</p>
+                    <div id="BtnRight" class="arrowBtn">
+                        <p id="ScrollCoffeeRight"></p>
+                    </div>
+                </div>
+            </div>
+            <div class="milkDiv">
+                <div class="milkDisplay"></div>
+            </div>
+            <div id="cupDiv" class="cupDiv">
+                <div id="liquidDisplay" class="liquidDisplay"></div>
+            </div>
+            <div id="coffeeStreamDiv" class="coffeeStreamDiv">
+                <div id="coffeeStreamDisplay" class="coffeeStreamDisplay"></div>
+            </div>
+            <div id="runBtn" class="greenBtn"></div>
+            <div id="stopBtn" class="redBtn"></div>
+            <div id="colorDisplay" class="colorDisplay"></div>
+            <div class="MLCount">
+                <div id="waterDisplay" class="waterDisplay"></div>
+                <p id="waterTextDisplay" class="waterTextDisplay">50ml</p>
+                <div class="waterControlsDiv">
+                    <div id="LowerWater" class="arrowBtnWater">
+                        <p id="waterRemoveText"></p>
+                    </div>
+                    <div id="AddWater" class="arrowBtnWater">
+                        <p id="waterAddText"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="tableDiv"></div>
+    </div>
+    <script src="main.js"></script>
+</body>
+
+</html>
